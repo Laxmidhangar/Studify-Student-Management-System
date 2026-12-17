@@ -4,10 +4,9 @@ import axios from "axios";
 import Auth from "./Auth";
 import "./App.css";
 
-const API = "http://127.0.0.1:5000/students";
+const API = "https://studify-backend-1v5m.onrender.com/students";
 
-axios.defaults.baseURL = "http://127.0.0.1:5000";
-
+axios.defaults.baseURL = "https://studify-backend-1v5m.onrender.com";
 axios.interceptors.request.use((config) => {
   const token = localStorage.getItem("token");
 
