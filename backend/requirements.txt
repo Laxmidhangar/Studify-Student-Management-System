@@ -19,7 +19,6 @@ pypiwin32==223
 python-dateutil==4.0.0
 python-dotenv==1.2.4
 pyttsx3==2.99
-pywin32==311
 requests==2.34.2
 sqlparse==0.6.1
 tzdata==2026.6
