@@ -3,7 +3,7 @@ import { useState } from "react";
 import axios from "axios";
 import "./Auth.css";
 
-const API = "https://studify-backend-1v5m.onrender.com";
+const API = "https://studify-backend-iv5m.onrender.com";
 function Auth({ onLogin }) {
   const [isLogin, setIsLogin] = useState(true);
 
